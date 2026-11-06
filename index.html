@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zen Oasis — Элитный Спа-центр</title>
+    <!-- Подключаем шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Подключаем стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#hero" class="logo" aria-label="Главная страница Zen Oasis">Zen Oasis</a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#hero">Главная</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#advantages">Преимущества</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger" aria-label="Открыть меню" role="button" tabindex="0" aria-expanded="false" aria-controls="navLinks">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Zen Oasis: <br>Искусство гармонии и покоя</h1>
+                <p>Премиальный спа-центр, где время замедляется, а тело и разум обретают баланс. Погрузитесь в атмосферу безмятежности и заботы о себе.</p>
+                <a href="#contacts" class="btn" aria-label="Записаться на сеанс">Записаться на сеанс</a>
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section id="about">
+            <div class="container">
+                <h2 class="section-title fade-in">О нас</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2>Философия Zen Oasis</h2>
+                        <p>Мы верим, что истинное расслабление начинается с уважения к себе и природе. В Zen Oasis мы соединяем древние спа-традиции с современными методиками ухода, чтобы подарить вам моменты подлинного покоя.</p>
+                        <p>Наш центр создан как пространство, свободное от суеты: натуральные материалы, приглушённый свет, ароматы эфирных масел и тишина, нарушаемая лишь шёпотом воды и пением птиц.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1523906834658-6e24ef384b63?q=80&w=1920&auto=format&fit=crop" alt="Интерьер спа-центра Zen Oasis: уютная зона отдыха с растениями и мягким светом" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services">
+            <div class="container">
+                <h2 class="section-title fade-in">Наши услуги</h2>
+                <div class="services-grid">
+                    <div class="service-card fade-in">
+                        <div class="service-icon">💆</div>
+                        <h3>Массаж</h3>
+                        <p>Классический, тайский и стоун-терапия. Снятие мышечных зажимов и глубокое расслабление.</p>
+                        <div class="service-price">от 4 500 ₽</div>
+                    </div>
+                    <div class="service-card fade-in">
+                        <div class="service-icon">🌿</div>
+                        <h3>Ароматерапия</h3>
+                        <p>Индивидуальный подбор эфирных масел для восстановления эмоционального фона и улучшения сна.</p>
+                        <div class="service-price">от 3 000 ₽</div>
+                    </div>
+                    <div class="service-card fade-in">
+                        <div class="service-icon">🛁</div>
+                        <h3>Спа-ритуалы</h3>
+                        <p>Комплексные программы: обертывания, пилинги и ванны Клеопатры для полного обновления кожи.</p>
+                        <div class="service-price">от 6 000 ₽</div>
+                    </div>
+                    <div class="service-card fade-in">
+                        <div class="service-icon">✨</div>
+                        <h3>Уход за лицом</h3>
+                        <p>Авторские методики с использованием органической косметики и японского массажа.</p>
+                        <div class="service-price">от 3 500 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advantages -->
+        <section id="advantages">
+            <div class="container">
+                <h2 class="section-title fade-in">Почему выбирают нас</h2>
+                <div class="advantages-grid">
+                    <div class="advantage-item fade-in">
+                        <div class="advantage-icon">🏆</div>
+                        <h3>Сертифицированные мастера</h3>
+                        <p>Каждый специалист имеет международные дипломы и стаж работы более 5 лет.</p>
+                    </div>
+                    <div class="advantage-item fade-in">
+                        <div class="advantage-icon">🌾</div>
+                        <h3>Натуральные масла</h3>
+                        <p>Мы используем только премиальные масла холодного отжима без синтетических добавок.</p>
+                    </div>
+                    <div class="advantage-item fade-in">
+                        <div class="advantage-icon">🤝</div>
+                        <h3>Индивидуальный подход</h3>
+                        <p>Перед сеансом мы проводим консультацию, чтобы составить программу именно для вас.</p>
+                    </div>
+                    <div class="advantage-item fade-in">
+                        <div class="advantage-icon">🕊️</div>
+                        <h3>Атмосфера спокойствия</h3>
+                        <p>Звукоизоляция, приглушенный свет и фоновая музыка создают эффект полного уединения.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section id="reviews">
+            <div class="container">
+                <h2 class="section-title fade-in">Отзывы наших гостей</h2>
+                <div class="reviews-grid">
+                    <div class="review-card fade-in">
+                        <div class="stars">★★★★★</div>
+                        <p>«Это лучшее место в городе, чтобы сбежать от суеты. После массажа с горячими камнями я почувствовала себя заново родившейся. Обслуживание на высшем уровне».</p>
+                        <div class="reviewer-name">Елена В., 42 года</div>
+                    </div>
+                    <div class="review-card fade-in">
+                        <div class="stars">★★★★★</div>
+                        <p>«Привел сюда супругу на годовщину, а в итоге записался сам. Ароматерапия — это нечто! Теперь хожу каждую неделю после тяжелых переговоров».</p>
+                        <div class="reviewer-name">Михаил С., 35 лет</div>
+                    </div>
+                    <div class="review-card fade-in">
+                        <div class="stars">★★★★★</div>
+                        <p>«Интерьер и сервис просто божественные. Девочки на ресепшене помнят мои предпочтения по чаю. Настоящий премиум-подход».</p>
+                        <div class="reviewer-name">Анна К., 29 лет</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacts -->
+        <section id="contacts">
+            <div class="container">
+                <h2 class="section-title fade-in">Свяжитесь с нами</h2>
+                <div class="contacts-wrapper">
+                    <div class="contact-info">
+                        <h3>Контактная информация</h3>
+                        <p>📍 г. Москва, ул. Спа-аллея, д. 1, БЦ «Гармония»</p>
+                        <p>📞 +7 (495) 234-56-78</p>
+                        <p>✉️ hello@zenoasis.ru</p>
+                        <p>🕙 Ежедневно: 10:00 – 22:00</p>
+                        <div class="social-links">
+                            <a href="#" class="social-btn" aria-label="Написать в Telegram">TG</a>
+                            <a href="#" class="social-btn" aria-label="Написать в ВКонтакте">VK</a>
+                            <a href="#" class="social-btn" aria-label="Подписаться в Instagram">IG</a>
+                        </div>
+                    </div>
+                    <form>
+                        <h3>Запись на сеанс</h3>
+                        <input type="text" name="name" placeholder="Ваше имя" required>
+                        <input type="tel" name="phone" placeholder="Телефон" required>
+                        <textarea name="message" placeholder="Желаемая дата, время или комментарий" rows="4"></textarea>
+                        <button type="submit" class="btn">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Zen Oasis. Все права защищены.</p>
+            <div class="footer-links">
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Пользовательское соглашение</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключаем скрипты -->
+    <script src="script.js"></script>
+</body>
+</html>
